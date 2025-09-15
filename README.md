@@ -2,7 +2,7 @@
 *Assistant Professor of Computer Science*  
 University of Nottingham Ningbo China (UNNC)  
 
-📧 fiseha.tesema@nottingham.edu.cn  
+📧 Fiseha-Berhanu.tesema@nottingham.edu.cn  
 🔗 [Google Scholar](https://scholar.google.com/citations?user=XoL3ZMAAAAAJ&hl=en) | [LinkedIn](https://www.linkedin.com/in/fiseha) | [OpenReview](https://openreview.net/profile?id=~Tesema_Fiseha_Berhanu1)
 
 ---
