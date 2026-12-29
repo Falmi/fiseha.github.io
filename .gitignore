@@ -1,0 +1,4 @@
+/input/*
+!/input/research-figures/
+/input/research-figures/*
+!/input/research-figures/.gitkeep

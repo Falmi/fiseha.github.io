@@ -1,0 +1,1011 @@
+{
+  "author": "Fiseha Berhanu Tesema",
+  "orcid": "0000-0002-7472-4007",
+  "publications": [
+    {
+      "id": "xu2027her",
+      "year": 2027,
+      "type": "Journal article",
+      "title": "HER-Seg: Holistically efficient segmentation for high-resolution medical images",
+      "authors": [
+        "Qing Xu",
+        "Zhenye Lou",
+        "Chenxin Li",
+        "Yue Li",
+        "Xiangjian He",
+        "Fiseha Berhanu Tesema",
+        "Rong Qu",
+        "Wenting Duan",
+        "Zhen Chen"
+      ],
+      "venue": "Medical Image Analysis",
+      "doi": "10.1016/j.media.2026.104409",
+      "topic": "Medical imaging",
+      "volume": "116",
+      "pages": "104409",
+      "note": "Published online November 2026. Assigned to the February 2027 issue.",
+      "related": {
+        "label": "Preprint and revision history",
+        "url": "https://arxiv.org/abs/2504.06205"
+      },
+      "evidence": "https://doi.org/10.1016/j.media.2026.104409"
+    },
+    {
+      "id": "amune2027surface",
+      "year": 2027,
+      "type": "Journal article",
+      "title": "Surface-spectroscopic and microscopic evidence for distinct protection of active carbon and passive stainless steels by green biomaterials",
+      "authors": [
+        "Ubani O. Amune",
+        "Moses M. Solomon",
+        "Di Hu",
+        "Jun He",
+        "Fiseha Berhanu Tesema",
+        "Francis Enujekwu",
+        "Saviour A. Umoren"
+      ],
+      "venue": "Journal of Industrial and Engineering Chemistry",
+      "doi": "10.1016/j.jiec.2026.09.005",
+      "topic": "Science and engineering",
+      "volume": "165",
+      "pages": "803–827",
+      "note": "Published online in 2026. Assigned to a 2027 issue.",
+      "evidence": "https://doi.org/10.1016/j.jiec.2026.09.005"
+    },
+    {
+      "id": "yao2026cooling",
+      "year": 2026,
+      "type": "Preprint",
+      "title": "A Climate-Adaptive Assessment Framework for Radiative Sky Cooling Across China: Meteorological Drivers, Material Strategies, and Building Energy Performance",
+      "authors": [
+        "Yi Yao",
+        "Jiashu Kong",
+        "Tongyu Zhou",
+        "Edward Cooper",
+        "Fiseha Berhanu Tesema",
+        "Bayu Utomo",
+        "Jo Darkwa",
+        "JingJing Shao",
+        "Weiguang Su",
+        "Yilin Li",
+        "Dengfeng Du"
+      ],
+      "venue": "SSRN",
+      "doi": "10.2139/ssrn.7022025",
+      "topic": "Science and engineering",
+      "evidence": "https://ssrn.com/abstract=7022025"
+    },
+    {
+      "id": "amune2026coatings",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "A comprehensive review of stimulus-based smart self-healing coatings for substrate protection",
+      "authors": [
+        "Ubani O. Amune",
+        "Moses M. Solomon",
+        "Di Hu",
+        "Jun He",
+        "Fiseha Berhanu Tesema",
+        "Saviour A. Umoren",
+        "Husnu Gerengi"
+      ],
+      "venue": "Progress in Organic Coatings",
+      "doi": "10.1016/j.porgcoat.2025.109669",
+      "topic": "Science and engineering",
+      "volume": "210",
+      "pages": "109669",
+      "evidence": "https://doi.org/10.1016/j.porgcoat.2025.109669"
+    },
+    {
+      "id": "zhang2026fusion",
+      "year": 2026,
+      "type": "Preprint",
+      "title": "Beyond Implicit Modality Competition: Structured Feature Interleaving for Infrared-Visible Image Fusion",
+      "authors": [
+        "Yihan Zhang",
+        "Qian Zhang",
+        "David Towey",
+        "Fiseha Berhanu Tesema",
+        "Fei Zhou",
+        "Guoping Qiu",
+        "Wen-Long Shang",
+        "Huan Jin"
+      ],
+      "venue": "SSRN",
+      "doi": "10.2139/ssrn.7528963",
+      "topic": "Multimodal AI",
+      "evidence": "https://api.crossref.org/works/10.2139/ssrn.7528963"
+    },
+    {
+      "id": "pang2026bcagdti",
+      "year": 2026,
+      "type": "Preprint",
+      "title": "Bidirectional Cross-Attention and Global Semantic Aggregation for Robust Drug–Target Interaction Prediction",
+      "authors": [
+        "Hao Pang",
+        "Fiseha Berhanu Tesema",
+        "Tianxiang Cui",
+        "Yuan Cheng"
+      ],
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-9809364/v1",
+      "topic": "Science and engineering",
+      "evidence": "https://www.researchsquare.com/article/rs-9809364/latest",
+      "related": {
+        "label": "Related journal article",
+        "url": "https://doi.org/10.1186/s12859-026-06634-6"
+      }
+    },
+    {
+      "id": "bogale2026boosted",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Boosted charge storage in symmetric supercapacitors using Zn–Co/MgCo2O4 hybrid nanosheets",
+      "authors": [
+        "Abebe Mola Bogale",
+        "Tholkappiyan Ramachandran",
+        "Myung Eun Suk",
+        "Bayissa Badada Badassa",
+        "Moses M. Solomon",
+        "Jun He",
+        "Abubakar Yusuf",
+        "Ramesh Kumar Raji",
+        "Bekuretsion Alemayohu Zenebe",
+        "Nurelegn Koku Amare",
+        "Fiseha B. Tesema"
+      ],
+      "venue": "Journal of Physics and Chemistry of Solids",
+      "doi": "10.1016/j.jpcs.2025.113079",
+      "topic": "Science and engineering",
+      "volume": "208",
+      "pages": "113079",
+      "related": {
+        "label": "Related SSRN version",
+        "url": "https://ssrn.com/abstract=5013917"
+      },
+      "evidence": "https://doi.org/10.1016/j.jpcs.2025.113079"
+    },
+    {
+      "id": "pang2026moltrans",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Controlled evaluation of architectural, classifier, and training refinements in MolTrans-based drug-target interaction prediction",
+      "authors": [
+        "Hao Pang",
+        "Fiseha Berhanu Tesema",
+        "Tianxiang Cui",
+        "Yuan Cheng",
+        "Yanwen Mao"
+      ],
+      "venue": "BMC Bioinformatics",
+      "doi": "10.1186/s12859-026-06634-6",
+      "topic": "Science and engineering",
+      "volume": "27",
+      "pages": "325",
+      "related": {
+        "label": "Related BCAG-DTI preprint",
+        "url": "https://doi.org/10.21203/rs.3.rs-9809364/v1"
+      },
+      "evidence": "https://doi.org/10.1186/s12859-026-06634-6"
+    },
+    {
+      "id": "bogale2026sodium",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Critical review of material design and interfacial chemistry in next-generation sodium-ion battery technology",
+      "authors": [
+        "Abebe Mola Bogale",
+        "Yedluri Anil Kumar",
+        "Myung Eun Suk",
+        "Fiseha B. Tesema",
+        "Moses M. Solomon",
+        "Sileyew Kassu Jilcha",
+        "Abdissa Yilma Tiky"
+      ],
+      "venue": "Journal of Power Sources",
+      "doi": "10.1016/j.jpowsour.2025.238584",
+      "topic": "Science and engineering",
+      "volume": "663",
+      "pages": "238584",
+      "evidence": "https://doi.org/10.1016/j.jpowsour.2025.238584"
+    },
+    {
+      "id": "hasan2026recycling",
+      "year": 2026,
+      "type": "Dataset",
+      "title": "Dataset and Reproducibility Materials for Uncertainty-Aware Surrogate-Assisted Learning in Deep Eutectic Solvent Battery Recycling",
+      "authors": [
+        "Ibrahim Hasan",
+        "Fiseha Berhanu Tesema",
+        "Akhil Garg",
+        "Moses M. Solomon",
+        "Nicholas M. Musyoka"
+      ],
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.21882468",
+      "topic": "Science and engineering",
+      "evidence": "https://api.datacite.org/dois/10.5281/zenodo.21882468"
+    },
+    {
+      "id": "xu2026delightsam",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "De-LightSAM: Modality-Decoupled Lightweight SAM for Generalizable Medical Segmentation",
+      "authors": [
+        "Qing Xu",
+        "Jiaxuan Li",
+        "Xiangjian He",
+        "Chenxin Li",
+        "Fiseha Berhanu Tesema",
+        "Wenting Duan",
+        "Zhen Chen",
+        "Rong Qu",
+        "Jonathan M. Garibaldi",
+        "Chang Wen Chen"
+      ],
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "doi": "10.1109/TCSVT.2025.3621309",
+      "topic": "Medical imaging",
+      "volume": "36",
+      "issue": "3",
+      "pages": "3782–3794",
+      "evidence": "https://nottingham-repository.worktribe.com/output/55346737/de-lightsam-modality-decoupled-lightweight-sam-for-generalizable-medical-segmentation"
+    },
+    {
+      "id": "shen2026pvaustralia",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Deep learning and explainable Artificial Intelligence for large-scale photovoltaic suitability analysis in Australian cities",
+      "authors": [
+        "Jie Shen",
+        "Fanghao Zheng",
+        "Fiseha Berhanu Tesema",
+        "Wu Deng",
+        "Anthony Graham Bellotti",
+        "Jing Xie"
+      ],
+      "venue": "Renewable Energy",
+      "doi": "10.1016/j.renene.2025.125025",
+      "topic": "Explainable AI",
+      "volume": "259",
+      "pages": "125025",
+      "selected": true,
+      "evidence": "https://doi.org/10.1016/j.renene.2025.125025"
+    },
+    {
+      "id": "wen2026pet",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Diffusion-Based Model for Parametric Ki Generation From Total-Body Dynamic PET of Short-Duration Scan",
+      "authors": [
+        "Meiyuan Wen",
+        "Yaping Wu",
+        "Zhenxing Huang",
+        "Xiangjian He",
+        "Fiseha B. Tesema",
+        "Zixiang Chen",
+        "Yunlong Gao",
+        "Wenbo Li",
+        "Xinlan Yang",
+        "Yongfeng Yang",
+        "Hairong Zheng",
+        "Dong Liang",
+        "Meiyun Wang",
+        "Zhanli Hu"
+      ],
+      "venue": "IEEE Transactions on Radiation and Plasma Medical Sciences",
+      "doi": "10.1109/TRPMS.2025.3566556",
+      "topic": "Medical imaging",
+      "volume": "10",
+      "issue": "1",
+      "pages": "16–25",
+      "note": "Early access in 2025.",
+      "evidence": "https://api.crossref.org/works/10.1109/trpms.2025.3566556"
+    },
+    {
+      "id": "li2026distmedvl",
+      "year": 2026,
+      "type": "Preprint",
+      "title": "DistMedVL: Distributional Vision-Language Alignment for Uncertainty-Aware Medical Image Segmentation",
+      "authors": [
+        "Jiaxuan Li",
+        "Qing Xu",
+        "Xiangjian He",
+        "Yue Li",
+        "Daokun Zhang",
+        "Fiseha B. Tesema",
+        "Rong Qu"
+      ],
+      "venue": "arXiv",
+      "doi": "10.48550/arXiv.2608.05683",
+      "topic": "Explainable AI",
+      "evidence": "https://arxiv.org/abs/2608.05683"
+    },
+    {
+      "id": "shen2026transferable",
+      "year": 2026,
+      "type": "Preprint",
+      "title": "Learning Transferable PV Siting Logic from Urban Deployment Patterns with Explainable Deep Learning",
+      "authors": [
+        "Jie Shen",
+        "Fanghao Zheng",
+        "Wu Deng",
+        "Tianyi Chen",
+        "Suwen Xiong",
+        "Anthony Bellotti",
+        "Fiseha Berhanu Tesema",
+        "Deo Prasad"
+      ],
+      "venue": "SSRN",
+      "doi": "10.2139/ssrn.6661886",
+      "topic": "Explainable AI",
+      "evidence": "https://api.crossref.org/works/10.2139/ssrn.6661886"
+    },
+    {
+      "id": "tesema2026lgps",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "LGPS: A lightweight GAN-based approach for polyp segmentation in colonoscopy images",
+      "authors": [
+        "Fiseha Berhanu Tesema",
+        "Alejandro Guerra-Manzanares",
+        "Tianxiang Cui",
+        "Qian Zhang",
+        "Moses M. Solomon",
+        "Xiangjian He"
+      ],
+      "venue": "Biomedical Signal Processing and Control",
+      "doi": "10.1016/j.bspc.2026.109777",
+      "topic": "Medical imaging",
+      "volume": "118",
+      "pages": "109777",
+      "selected": true,
+      "related": {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2503.18294"
+      },
+      "evidence": "https://doi.org/10.1016/j.bspc.2026.109777"
+    },
+    {
+      "id": "gobena2026litecrack",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "LiteCrackSeg: A lightweight hybrid CNN–transformer for efficient crack segmentation",
+      "authors": [
+        "Kaleb Amsalu Gobena",
+        "MD Youshuf Khan Rakib",
+        "Fiseha Berhanu Tesema",
+        "Galana Fekadu Asafa",
+        "Shengbing Ren"
+      ],
+      "venue": "PLOS One",
+      "doi": "10.1371/journal.pone.0347765",
+      "topic": "Computer vision",
+      "volume": "21",
+      "issue": "4",
+      "pages": "e0347765",
+      "evidence": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0347765"
+    },
+    {
+      "id": "cao2026mcdnet",
+      "year": 2026,
+      "type": "Preprint",
+      "title": "MCD-Net: A Lightweight Deep Learning Baseline for Optical-Only Moraine Segmentation",
+      "authors": [
+        "Zhehuan Cao",
+        "Fiseha Berhanu Tesema",
+        "Ping Fu",
+        "Jianfeng Ren",
+        "Ahmed Nasr"
+      ],
+      "venue": "arXiv",
+      "doi": "10.48550/arXiv.2601.02091",
+      "topic": "Computer vision",
+      "evidence": "https://arxiv.org/abs/2601.02091"
+    },
+    {
+      "id": "fan2026retrospective",
+      "year": 2026,
+      "type": "Preprint",
+      "title": "Retrospective drug registration review prediction with FT-based competing risks: multi-horizon comparisons and name-cold evaluation in China",
+      "authors": [
+        "Wenjing Fan",
+        "Hao Pang",
+        "Shan Jiang",
+        "Hongying Li",
+        "Pengcheng Tang",
+        "Huifeng Sun",
+        "Fiseha Berhanu Tesema"
+      ],
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-11606301/v1",
+      "topic": "Science and engineering",
+      "evidence": "https://api.crossref.org/works/10.21203/rs.3.rs-11606301/v1"
+    },
+    {
+      "id": "li2026uniultra",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "UniUltra: Interactive Parameter-Efficient SAM2 for Universal Ultrasound Segmentation",
+      "authors": [
+        "Yue Li",
+        "Qing Xu",
+        "Yixuan Zhang",
+        "Xiangjian He",
+        "Qian Zhang",
+        "Yuan Yao",
+        "Fiseha Berhanu Tesema",
+        "Xin Chen",
+        "Ruili Wang",
+        "Zhen Chen",
+        "Chang Wen Chen"
+      ],
+      "venue": "IEEE Transactions on Multimedia",
+      "doi": "10.1109/TMM.2026.3687007",
+      "topic": "Medical imaging",
+      "evidence": "https://nottingham-repository.worktribe.com/output/60455070/uniultra-interactive-parameter-efficient-sam2-for-universal-ultrasound-segmentation",
+      "related": {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2511.15771"
+      }
+    },
+    {
+      "id": "shen2026deployment",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Why theoretical photovoltaic suitability does not fully predict deployment: interpretable deep learning of urban-scale siting across Chinese cities",
+      "authors": [
+        "Jie Shen",
+        "Fanghao Zheng",
+        "Tianyi Chen",
+        "Yuanli Ma",
+        "Wu Deng",
+        "Anthony Graham Bellotti",
+        "Fiseha Berhanu Tesema",
+        "Deo Prasad"
+      ],
+      "venue": "Applied Energy",
+      "doi": "10.1016/j.apenergy.2026.128228",
+      "topic": "Explainable AI",
+      "volume": "421",
+      "pages": "128228",
+      "related": {
+        "label": "Related DL4PV preprint",
+        "url": "https://doi.org/10.2139/ssrn.6142509"
+      },
+      "evidence": "https://doi.org/10.1016/j.apenergy.2026.128228"
+    },
+    {
+      "id": "chai2025iou",
+      "year": 2025,
+      "type": "Conference paper",
+      "title": "Accelerating Convergence in Bounding Box Regression with a Refined IoU Loss Function",
+      "authors": [
+        "Enhui Chai",
+        "Xingyu Li",
+        "Tianxiang Cui",
+        "Zheng Lu",
+        "Fiseha Berhanu Tesema"
+      ],
+      "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+      "doi": "10.1109/ICASSP49660.2025.10889366",
+      "topic": "Computer vision",
+      "evidence": "https://dblp.org/rec/conf/icassp/ChaiLC0T25"
+    },
+    {
+      "id": "tesema2025reflective",
+      "year": 2025,
+      "type": "Book chapter",
+      "title": "Advancing Teaching Practices Through Professional Development Through a Reflective Approach",
+      "authors": [
+        "Fiseha Berhanu Tesema",
+        "Gareth Richard Morris"
+      ],
+      "venue": "Training and Development in Transnational Higher Education",
+      "doi": "10.4018/979-8-3373-1897-4.ch012",
+      "topic": "Education",
+      "publisher": "IGI Global",
+      "evidence": "https://www.irma-international.org/viewtitle/376666/?isxn=9798337318974"
+    },
+    {
+      "id": "nasr2025ipmsm",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "ANN-Assisted Model Predictive Control Method for IPMSM Drive Using Torque-Deviations Mapping",
+      "authors": [
+        "Ahmed Nasr",
+        "Chunyang Gu",
+        "Jing Li",
+        "Fiseha Berhanu Tesema",
+        "Giampaolo Buticchi",
+        "Chris Gerada",
+        "He Zhang"
+      ],
+      "venue": "IEEE Transactions on Transportation Electrification",
+      "doi": "10.1109/TTE.2025.3592882",
+      "topic": "Intelligent systems",
+      "volume": "11",
+      "issue": "5",
+      "pages": "12633–12646",
+      "evidence": "https://nottingham-repository.worktribe.com/index.php/output/52157084/ann-assisted-model-predictive-control-method-for-ipmsm-drive-using-torque-deviations-mapping"
+    },
+    {
+      "id": "solomon2025carbon",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "Combined experimental, theoretical, & machine learning studies of anticorrosion properties of hydroxyethyl cellulose, L-glutamic acid, & potassium acesulfame-derived carbon dots",
+      "authors": [
+        "Moses M. Solomon",
+        "Ubani O. Amune",
+        "Xiaomeng He",
+        "Hairun Wang",
+        "Jun He",
+        "Di Hu",
+        "Fiseha Berhanu Tesema",
+        "Hainam Do",
+        "Abdelkarim Ait Mansour",
+        "Rachid Salghi",
+        "Saviour A. Umoren"
+      ],
+      "venue": "Carbon",
+      "doi": "10.1016/j.carbon.2025.120772",
+      "topic": "Science and engineering",
+      "volume": "245",
+      "pages": "120772",
+      "evidence": "https://pure.kfupm.edu.sa/en/publications/combined-experimental-theoretical-amp-machine-learning-studies-of/"
+    },
+    {
+      "id": "famiyeh2025oxidative",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "Decoding PM2.5 oxidative potential in Ningbo, China: Key chemicals, sources, and health risks via dual-assay and machine learning",
+      "authors": [
+        "Lord Famiyeh",
+        "Ke Chen",
+        "Jingsha Xu",
+        "Fiseha Berhanu Tesema",
+        "Mosses Solomon",
+        "Dongsheng Ji",
+        "Honghui Xu",
+        "Chengjun Wang",
+        "Qingjun Guo",
+        "Conghua Wen",
+        "John L Zhou",
+        "Jun He"
+      ],
+      "venue": "Journal of Hazardous Materials",
+      "doi": "10.1016/j.jhazmat.2025.138877",
+      "topic": "Science and engineering",
+      "volume": "495",
+      "pages": "138877",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/40505393/"
+    },
+    {
+      "id": "betalo2025multiagent",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "Generative AI-Driven Multiagent DRL for Task Allocation in UAV-Assisted EMPD Within 6G-Enabled SAGIN Networks",
+      "authors": [
+        "Mesfin Leranso Betalo",
+        "Inam Ullah",
+        "Fiseha Berhanu Tesema",
+        "Zongze Wu",
+        "Jianqiang Li",
+        "Xiaoshan Bai"
+      ],
+      "venue": "IEEE Internet of Things Journal",
+      "doi": "10.1109/JIOT.2025.3579780",
+      "topic": "Intelligent systems",
+      "volume": "12",
+      "issue": "17",
+      "pages": "35890–35907",
+      "evidence": "https://dblp.org/rec/journals/iotj/BetaloUTWLB25"
+    },
+    {
+      "id": "shen2025urban",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "Optimizing Urban Land-Use Through Deep Reinforcement Learning: A Case Study in Hangzhou for Reducing Carbon Emissions",
+      "authors": [
+        "Jie Shen",
+        "Fanghao Zheng",
+        "Tianyi Chen",
+        "Wu Deng",
+        "Anthony Bellotti",
+        "Fiseha Berhanu Tesema",
+        "Elena Lucchi"
+      ],
+      "venue": "Land",
+      "doi": "10.3390/land14122368",
+      "topic": "Science and engineering",
+      "volume": "14",
+      "issue": "12",
+      "pages": "2368",
+      "evidence": "https://doi.org/10.3390/land14122368"
+    },
+    {
+      "id": "famiyeh2025risk",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "Refining source-specific lung cancer risk assessment from PM2.5-bound PAHs: Integrating component-based potency factors and machine learning in Ningbo, China",
+      "authors": [
+        "Lord Famiyeh",
+        "Ke Chen",
+        "Fiseha Berhanu Tesema",
+        "Celeb Kelly",
+        "Dongsheng Ji",
+        "Hang Xiao",
+        "Lei Tong",
+        "Zongshuang Wang",
+        "Jun He"
+      ],
+      "venue": "Ecotoxicology and Environmental Safety",
+      "doi": "10.1016/j.ecoenv.2025.118174",
+      "topic": "Science and engineering",
+      "volume": "297",
+      "pages": "118174",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/40286738/"
+    },
+    {
+      "id": "bogale2025mos",
+      "year": 2025,
+      "type": "Journal article",
+      "title": "Structurally engineered MoS2@CuCo2O4 with palm-leaf morphology for button-type supercapacitor applications",
+      "authors": [
+        "Abebe Mola Bogale",
+        "Tholkappiyan Ramachandran",
+        "Lemma Teshome Tufa",
+        "Bayissa Badada Badassa",
+        "Myung Eun Suk",
+        "Rosaiah Pitcheri",
+        "Jaebeom Lee",
+        "Sileyew Kassu Jilcha",
+        "Abdissa Yilma Tiky",
+        "Bekuretsion Alemayohu Zenebe",
+        "Nurelegn Koku Amare",
+        "Moses M. Solomon",
+        "Fiseha B. Tesema"
+      ],
+      "venue": "Materials Science in Semiconductor Processing",
+      "doi": "10.1016/j.mssp.2025.109958",
+      "topic": "Science and engineering",
+      "volume": "200",
+      "pages": "109958",
+      "evidence": "https://api.crossref.org/works/10.1016/j.mssp.2025.109958",
+      "related": {
+        "label": "Related SSRN version",
+        "url": "https://doi.org/10.2139/ssrn.5031917"
+      }
+    },
+    {
+      "id": "tesema2025stereo",
+      "year": 2025,
+      "type": "Book chapter",
+      "title": "Teaching Stereo Vision in a Multicultural Classroom With Active Learning and Multimedia Resources for Enhanced Engagement",
+      "authors": [
+        "Fiseha Berhanu Tesema",
+        "Gareth Richard Morris"
+      ],
+      "venue": "Training and Development in Transnational Higher Education",
+      "doi": "10.4018/979-8-3373-1897-4.ch002",
+      "topic": "Education",
+      "pages": "21–38",
+      "publisher": "IGI Global",
+      "evidence": "https://doi.org/10.4018/979-8-3373-1897-4.ch002"
+    },
+    {
+      "id": "morris2024retention",
+      "year": 2024,
+      "type": "Book chapter",
+      "title": "Enhancing Cost Savings and Performance Through Employment Retention Initiatives: The Importance of Motivation, Satisfaction, Community, and Wellbeing",
+      "authors": [
+        "Gareth Richard Morris",
+        "Jinting Ye",
+        "Fiseha Berhanu Tesema",
+        "Qing Qing Cao",
+        "Jonathan Culbert"
+      ],
+      "venue": "Engaging Higher Education Teachers and Students With Transnational Leadership",
+      "doi": "10.4018/979-8-3693-6100-9.ch005",
+      "topic": "Education",
+      "publisher": "IGI Global",
+      "pages": "84–102",
+      "evidence": "https://doi.org/10.4018/979-8-3693-6100-9.ch005"
+    },
+    {
+      "id": "xu2024esp",
+      "year": 2024,
+      "type": "Preprint",
+      "title": "ESP-MedSAM: Efficient Self-Prompting SAM for Universal Domain-Generalized Medical Image Segmentation",
+      "authors": [
+        "Qing Xu",
+        "Jiaxuan Li",
+        "Xiangjian He",
+        "Ziyu Liu",
+        "Zhen Chen",
+        "Wenting Duan",
+        "Chenxin Li",
+        "Maggie M. He",
+        "Fiseha B. Tesema",
+        "Wooi P. Cheah",
+        "Yi Wang",
+        "Rong Qu",
+        "Jonathan M. Garibaldi"
+      ],
+      "venue": "arXiv",
+      "doi": "10.48550/arXiv.2407.14153",
+      "topic": "Medical imaging",
+      "evidence": "https://arxiv.org/abs/2407.14153"
+    },
+    {
+      "id": "morris2024navigating",
+      "year": 2024,
+      "type": "Book chapter",
+      "title": "Navigating Transnational Higher Education Management: Insights From Experience",
+      "authors": [
+        "Gareth Richard Morris",
+        "Junhua Mo",
+        "Fiseha Berhanu Tesema",
+        "Katherine Wang",
+        "Lei Li"
+      ],
+      "venue": "Developments and Future Trends in Transnational Higher Education Leadership",
+      "doi": "10.4018/979-8-3693-2857-6.ch003",
+      "topic": "Education",
+      "publisher": "IGI Global",
+      "pages": "39–54",
+      "evidence": "https://doi.org/10.4018/979-8-3693-2857-6.ch003"
+    },
+    {
+      "id": "morris2024planning",
+      "year": 2024,
+      "type": "Book chapter",
+      "title": "Planning Ahead: Exploring the Leadership Competencies That Transnational Higher Education Leaders and Managers Need",
+      "authors": [
+        "Gareth Richard Morris",
+        "Qing Qing Cao",
+        "Wendy Weng",
+        "Fiseha Berhanu Tesema",
+        "Tingting Zhao"
+      ],
+      "venue": "Engaging Higher Education Teachers and Students With Transnational Leadership",
+      "doi": "10.4018/979-8-3693-6100-9.ch001",
+      "topic": "Education",
+      "publisher": "IGI Global",
+      "pages": "1–14",
+      "evidence": "https://doi.org/10.4018/979-8-3693-6100-9.ch001"
+    },
+    {
+      "id": "morris2024community",
+      "year": 2024,
+      "type": "Professional article",
+      "title": "To build a community in higher education, start from the ground up",
+      "authors": [
+        "Gareth Morris",
+        "Fiseha Berhanu Tesema"
+      ],
+      "venue": "Times Higher Education Campus",
+      "doi": "",
+      "topic": "Education",
+      "url": "https://www.timeshighereducation.com/campus/build-community-higher-education-start-ground",
+      "evidence": "https://www.timeshighereducation.com/campus/build-community-higher-education-start-ground"
+    },
+    {
+      "id": "tesema2023addressee",
+      "year": 2023,
+      "type": "Journal article",
+      "title": "Addressee Detection Using Facial and Audio Features in Mixed Human–Human and Human–Robot Settings: A Deep Learning Framework",
+      "authors": [
+        "Fiseha B. Tesema",
+        "Jason Gu",
+        "Wei Song",
+        "Hong Wu",
+        "Shiqiang Zhu",
+        "Zheyuan Lin",
+        "Min Huang",
+        "Wen Wang",
+        "Rajesh Kumar"
+      ],
+      "venue": "IEEE Systems, Man, and Cybernetics Magazine",
+      "doi": "10.1109/MSMC.2022.3224843",
+      "topic": "Multimodal AI",
+      "volume": "9",
+      "issue": "2",
+      "pages": "25–38",
+      "evidence": "https://doi.org/10.1109/MSMC.2022.3224843"
+    },
+    {
+      "id": "tesema2023audiovisual",
+      "year": 2023,
+      "type": "Journal article",
+      "title": "Efficient Audiovisual Fusion for Active Speaker Detection",
+      "authors": [
+        "Fiseha B. Tesema",
+        "Jason Gu",
+        "Wei Song",
+        "Hong Wu",
+        "Shiqiang Zhu",
+        "Zheyuan Lin"
+      ],
+      "venue": "IEEE Access",
+      "doi": "10.1109/ACCESS.2023.3267668",
+      "topic": "Multimodal AI",
+      "volume": "11",
+      "pages": "45140–45153",
+      "selected": true,
+      "evidence": "https://ieeexplore.ieee.org/document/10103538"
+    },
+    {
+      "id": "tesema2022endtoend",
+      "year": 2022,
+      "type": "Conference paper",
+      "title": "End-to-end audiovisual feature fusion for active speaker detection",
+      "authors": [
+        "Fiseha B. Tesema",
+        "Zheyuan Lin",
+        "Shiqiang Zhu",
+        "Wei Song",
+        "Jason Gu",
+        "Hong Wu"
+      ],
+      "venue": "Fourteenth International Conference on Digital Image Processing (ICDIP)",
+      "doi": "10.1117/12.2643881",
+      "topic": "Multimodal AI",
+      "publisher": "SPIE",
+      "related": {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2207.13434"
+      },
+      "evidence": "https://doi.org/10.1117/12.2643881"
+    },
+    {
+      "id": "huang2022realtime",
+      "year": 2022,
+      "type": "Conference paper",
+      "title": "Real-time Architecture for Audio-Visual Active Speaker Detection",
+      "authors": [
+        "Min Huang",
+        "Wen Wang",
+        "Zheyuan Lin",
+        "Fiseha B. Tesema",
+        "Shanshan Ji",
+        "Jason Gu",
+        "Minhong Wang",
+        "Wei Song",
+        "Te Li",
+        "Shiqiang Zhu"
+      ],
+      "venue": "IEEE International Conference on Robotics and Biomimetics (ROBIO)",
+      "doi": "10.1109/ROBIO55434.2022.10011692",
+      "topic": "Multimodal AI",
+      "pages": "1377–1382",
+      "evidence": "https://doi.org/10.1109/ROBIO55434.2022.10011692"
+    },
+    {
+      "id": "onginjo2021kickstarter",
+      "year": 2021,
+      "type": "Journal article",
+      "title": "Analyzing the impact of social capital on US based Kickstarter projects outcome",
+      "authors": [
+        "Joseph Ochieng Onginjo",
+        "Dong Mei Zhou",
+        "Tesema Fiseha Berhanu",
+        "Sime Welde Gebrile Belihu"
+      ],
+      "venue": "Heliyon",
+      "doi": "10.1016/j.heliyon.2021.e07425",
+      "topic": "Science and engineering",
+      "volume": "7",
+      "issue": "7",
+      "pages": "e07425",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327500/"
+    },
+    {
+      "id": "tesema2020hybrid",
+      "year": 2020,
+      "type": "Journal article",
+      "title": "Hybrid channel based pedestrian detection",
+      "authors": [
+        "Fiseha B. Tesema",
+        "Hong Wu",
+        "Mingjian Chen",
+        "Junpeng Lin",
+        "William Zhu",
+        "Kaizhu Huang"
+      ],
+      "venue": "Neurocomputing",
+      "doi": "10.1016/j.neucom.2019.12.110",
+      "topic": "Computer vision",
+      "volume": "389",
+      "pages": "1–8",
+      "related": {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/1912.12431"
+      },
+      "evidence": "https://doi.org/10.1016/j.neucom.2019.12.110"
+    },
+    {
+      "id": "berhanu2018crime",
+      "year": 2018,
+      "type": "Conference paper",
+      "title": "Crime Prediction and Prevention (CPP) in USA, Based on USA Criminal Data of 2007",
+      "authors": [
+        "Tesema Fiseha Berhanu",
+        "Adasa Nkrumah Kofi Frimpong",
+        "Ping Li",
+        "Moses Amoah"
+      ],
+      "venue": "MakeLearn and TIIM International Conference",
+      "doi": "",
+      "topic": "Science and engineering",
+      "publisher": "ToKnowPress",
+      "url": "https://toknowpress.net/ISBN/978-961-6914-23-9/MakeLearn2018.pdf#page=45",
+      "evidence": "https://toknowpress.net/ISBN/978-961-6914-23-9/MakeLearn2018.pdf#page=45"
+    },
+    {
+      "id": "tesema2018pyramid",
+      "year": 2018,
+      "type": "Conference paper",
+      "title": "Feature Fusing of Feature Pyramid Network for Multi-Scale Pedestrian Detection",
+      "authors": [
+        "Fiseha B. Tesema",
+        "Junpeng Lin",
+        "Jie Ou",
+        "Hong Wu",
+        "William Zhu"
+      ],
+      "venue": "International Computer Conference on Wavelet Active Media Technology and Information Processing (ICCWAMTIP)",
+      "doi": "10.1109/ICCWAMTIP.2018.8632614",
+      "topic": "Computer vision",
+      "pages": "10–13",
+      "evidence": "https://ieeexplore.ieee.org/document/8632614"
+    },
+    {
+      "id": "tesema2018contour",
+      "year": 2018,
+      "type": "Conference paper",
+      "title": "Human Segmentation with Deep Contour-Aware Network",
+      "authors": [
+        "Fiseha B. Tesema",
+        "Hong Wu",
+        "William Zhu"
+      ],
+      "venue": "International Conference on Computing and Artificial Intelligence (ICCAI)",
+      "doi": "10.1145/3194452.3194471",
+      "topic": "Computer vision",
+      "publisher": "ACM",
+      "evidence": "https://dblp.org/db/conf/iccai/iccai2018.html"
+    },
+    {
+      "id": "berhanu2015performance",
+      "year": 2015,
+      "type": "Journal article",
+      "title": "Students’ Performance Prediction based on their Academic Record",
+      "authors": [
+        "Fiseha Berhanu",
+        "Addisalem Abera"
+      ],
+      "venue": "International Journal of Computer Applications",
+      "doi": "10.5120/ijca2015907348",
+      "topic": "Education",
+      "volume": "131",
+      "issue": "5",
+      "pages": "27–35",
+      "evidence": "https://doi.org/10.5120/ijca2015907348"
+    },
+    {
+      "id": "tesema2013oromo",
+      "year": 2013,
+      "type": "Thesis",
+      "title": "Afaan Oromo Automatic News Text Summarizer Based on Sentence Selection Function",
+      "authors": [
+        "Fiseha Berhanu Tesema"
+      ],
+      "venue": "Addis Ababa University",
+      "doi": "",
+      "topic": "Natural language processing",
+      "url": "https://etd.aau.edu.et/items/942db70b-13d2-424c-89f9-57da902ec29a",
+      "evidence": "https://etd.aau.edu.et/items/942db70b-13d2-424c-89f9-57da902ec29a"
+    }
+  ]
+}
